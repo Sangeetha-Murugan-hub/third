@@ -1,0 +1,35 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.counter-container{
+    margin-top:100px;
+}
+
+#count{
+    font-size:60px;
+    margin:20px 0;
+}
+
+#message{
+    font-size:20px;
+    font-weight:bold;
+    height:25px;
+}
+
+button{
+    padding:10px 25px;
+    font-size:18px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
